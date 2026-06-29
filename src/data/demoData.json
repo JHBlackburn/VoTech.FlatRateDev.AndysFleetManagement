@@ -1,0 +1,437 @@
+{
+  "branding": {
+    "companyName": "Andy's Automotive Fleet Services",
+    "tagline": "Andy's gets you unstuck. Ask about an Andy's+ membership.",
+    "positioning": "Jacksonville's most convenient fleet maintenance company to do business with.",
+    "membershipName": "Andy's+",
+    "membershipSubtitle": "Comprehensive fleet concierge membership"
+  },
+  "assets": {
+    "homeHeroImage": "/hero-broken-transit.jpg",
+    "imStuckHeroImage": "/assets/broken-down-van.png",
+    "fallbackHeroLabel": "Broken-down fleet van placeholder"
+  },
+  "users": [
+    {
+      "id": "guest",
+      "type": "guest",
+      "name": "",
+      "email": "",
+      "phone": "",
+      "company": "",
+      "membershipStatus": "none"
+    },
+    {
+      "id": "user-sarah-jenkins",
+      "type": "fleet_manager",
+      "name": "Sarah Jenkins",
+      "email": "sarah.jenkins@floridawidecoldchain.com",
+      "phone": "(904) 555-0148",
+      "company": "Florida Wide Cold Chain Transfer, LLC",
+      "membershipStatus": "none",
+      "defaultVehicleId": "veh-transit-17",
+      "savedDestinations": {
+        "home": "1448 Riverplace Blvd, Jacksonville, FL 32207",
+        "work": "7800 Philips Hwy, Jacksonville, FL 32256"
+      }
+    },
+    {
+      "id": "user-duval-plumbing",
+      "type": "fleet_manager",
+      "name": "Marcus Bell",
+      "email": "marcus.bell@duvalplumbingfleet.com",
+      "phone": "(904) 555-0119",
+      "company": "Duval Plumbing Fleet",
+      "membershipStatus": "andys_plus",
+      "defaultVehicleId": "veh-promaster-9",
+      "savedDestinations": {
+        "home": "4217 San Pablo Rd S, Jacksonville, FL 32224",
+        "work": "6025 Powers Ave, Jacksonville, FL 32217"
+      }
+    }
+  ],
+  "companies": [
+    {
+      "id": "co-florida-wide-cold-chain",
+      "name": "Florida Wide Cold Chain Transfer, LLC",
+      "type": "regional refrigerated logistics",
+      "contactName": "Sarah Jenkins",
+      "contactEmail": "sarah.jenkins@floridawidecoldchain.com",
+      "contactPhone": "(904) 555-0148",
+      "membershipStatus": "none",
+      "fleetCount": 12,
+      "homeBase": "7800 Philips Hwy, Jacksonville, FL 32256"
+    },
+    {
+      "id": "co-duval-plumbing",
+      "name": "Duval Plumbing Fleet",
+      "type": "commercial plumbing services",
+      "contactName": "Marcus Bell",
+      "contactEmail": "marcus.bell@duvalplumbingfleet.com",
+      "contactPhone": "(904) 555-0119",
+      "membershipStatus": "andys_plus",
+      "fleetCount": 8,
+      "homeBase": "6025 Powers Ave, Jacksonville, FL 32217"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "veh-transit-17",
+      "companyId": "co-florida-wide-cold-chain",
+      "year": 2022,
+      "make": "Ford",
+      "model": "Transit Cargo 250",
+      "color": "White",
+      "unitNumber": "Unit 17",
+      "plate": "FCW-214",
+      "trailerBranding": "Florida Wide Cold Chain",
+      "notes": "Small refrigerated delivery truck used regionally across North Florida and South Georgia"
+    },
+    {
+      "id": "veh-promaster-9",
+      "companyId": "co-duval-plumbing",
+      "year": 2021,
+      "make": "Ram",
+      "model": "ProMaster 2500",
+      "color": "White",
+      "unitNumber": "Unit 9",
+      "plate": "DVP-309",
+      "trailerBranding": "Duval Plumbing Fleet",
+      "notes": "Service van used in greater Jacksonville"
+    }
+  ],
+  "locations": {
+    "seedCurrentLocation": {
+      "label": "Southside Demo Location",
+      "address": "4681 Lenoir Ave S, Jacksonville, FL 32216",
+      "latitude": 30.2481,
+      "longitude": -81.6008
+    },
+    "demoWorkLocation": {
+      "label": "Work",
+      "address": "7800 Philips Hwy, Jacksonville, FL 32256",
+      "latitude": 30.2202,
+      "longitude": -81.5899
+    },
+    "demoHomeLocation": {
+      "label": "Home",
+      "address": "1448 Riverplace Blvd, Jacksonville, FL 32207",
+      "latitude": 30.3124,
+      "longitude": -81.6554
+    }
+  },
+  "hotels": [
+    {
+      "id": "hotel-jtb-hampton",
+      "name": "Hampton Inn Jacksonville South/I-95 at JTB",
+      "brand": "Hampton Inn",
+      "address": "4681 Lenoir Avenue South, Jacksonville, FL 32216",
+      "phone": "(904) 281-9700",
+      "distanceMiles": 0.3,
+      "nightlyRate": 179,
+      "roomType": "1 King Bed",
+      "availability": "Available",
+      "petFriendly": true
+    },
+    {
+      "id": "hotel-deerwood-hampton",
+      "name": "Hampton Inn & Suites Jacksonville Deerwood Park",
+      "brand": "Hampton Inn & Suites",
+      "address": "4415 Southside Blvd, Jacksonville, FL 32216",
+      "phone": "(904) 296-2222",
+      "distanceMiles": 3.8,
+      "nightlyRate": 189,
+      "roomType": "1 King Bed",
+      "availability": "Available",
+      "petFriendly": false
+    },
+    {
+      "id": "hotel-downtown-hampton",
+      "name": "Hampton Inn Jacksonville Downtown I-95",
+      "brand": "Hampton Inn",
+      "address": "1331 Prudential Dr, Jacksonville, FL 32207",
+      "phone": "(904) 396-7773",
+      "distanceMiles": 8.7,
+      "nightlyRate": 209,
+      "roomType": "1 King Bed",
+      "availability": "Available",
+      "petFriendly": true
+    },
+    {
+      "id": "hotel-airport-hampton",
+      "name": "Hampton Inn & Suites Jacksonville-Airport",
+      "brand": "Hampton Inn & Suites",
+      "address": "13551 Airport Court, Jacksonville, FL 32218",
+      "phone": "(904) 741-2800",
+      "distanceMiles": 24.4,
+      "nightlyRate": 169,
+      "roomType": "1 King Bed",
+      "availability": "Limited",
+      "petFriendly": false
+    },
+    {
+      "id": "hotel-orange-park-hampton",
+      "name": "Hampton Inn & Suites Jacksonville Orange Park",
+      "brand": "Hampton Inn & Suites",
+      "address": "141 Park Ave, Orange Park, FL 32073",
+      "phone": "(904) 269-3555",
+      "distanceMiles": 17.1,
+      "nightlyRate": 174,
+      "roomType": "1 King Bed",
+      "availability": "Available",
+      "petFriendly": true
+    },
+    {
+      "id": "hotel-southbank-hilton-garden",
+      "name": "Hilton Garden Inn Jacksonville Downtown Southbank",
+      "brand": "Hilton Garden Inn",
+      "address": "1201 Kings Ave, Jacksonville, FL 32207",
+      "phone": "(904) 396-2400",
+      "distanceMiles": 8.9,
+      "nightlyRate": 199,
+      "roomType": "1 King Bed",
+      "availability": "Available",
+      "petFriendly": false
+    }
+  ],
+  "rideshareQuotes": {
+    "hotel": {
+      "uber": {
+        "provider": "Uber",
+        "serviceLevel": "Uber Comfort",
+        "price": 34,
+        "etaMinutes": 6,
+        "status": "Ready to request"
+      },
+      "lyft": {
+        "provider": "Lyft",
+        "serviceLevel": "Lyft Preferred",
+        "price": 32,
+        "etaMinutes": 7,
+        "status": "Ready to request"
+      }
+    },
+    "home": {
+      "uber": {
+        "provider": "Uber",
+        "serviceLevel": "Uber Comfort",
+        "price": 28,
+        "etaMinutes": 5,
+        "status": "Ready to request"
+      },
+      "lyft": {
+        "provider": "Lyft",
+        "serviceLevel": "Lyft Preferred",
+        "price": 30,
+        "etaMinutes": 6,
+        "status": "Ready to request"
+      }
+    },
+    "work": {
+      "uber": {
+        "provider": "Uber",
+        "serviceLevel": "Uber Comfort",
+        "price": 24,
+        "etaMinutes": 5,
+        "status": "Ready to request"
+      },
+      "lyft": {
+        "provider": "Lyft",
+        "serviceLevel": "Lyft Preferred",
+        "price": 25,
+        "etaMinutes": 6,
+        "status": "Ready to request"
+      }
+    }
+  },
+  "rentalOptions": [
+    {
+      "id": "rental-enterprise-standard",
+      "provider": "Enterprise",
+      "vehicleClass": "Standard SUV",
+      "dailyRate": 72,
+      "deliveryFee": 39,
+      "estimatedDeliveryHours": 3,
+      "status": "Available for delivery"
+    },
+    {
+      "id": "rental-enterprise-midsize",
+      "provider": "Enterprise",
+      "vehicleClass": "Midsize Sedan",
+      "dailyRate": 58,
+      "deliveryFee": 39,
+      "estimatedDeliveryHours": 3,
+      "status": "Available for delivery"
+    }
+  ],
+  "pricingDefaults": {
+    "andysConciergeDispatch": 99,
+    "taxesAndFees": 22,
+    "membershipDiscountPercent": 50
+  },
+  "membershipOffer": {
+    "name": "Andy's+",
+    "subtitle": "Comprehensive fleet concierge membership",
+    "offerText": "Join Andy's+ within 24 hours and get 50% off today's concierge bundle.",
+    "postCheckoutToast": "Email sent! Check it when safe within 24 hours and get 50% off with signup."
+  },
+  "mockCard": {
+    "cardholderName": "Sarah Jenkins",
+    "cardNumber": "4111 1111 1111 1111",
+    "expiry": "12/29",
+    "cvv": "123",
+    "zip": "32256"
+  },
+  "incidentTemplate": {
+    "rescueId": "RSC-1048",
+    "status": "active",
+    "issueType": "Overheating / cooling issue",
+    "safetyStatus": "I'm roadside / need help fast",
+    "etaMinutes": 90,
+    "selectedWaitOption": "hotel",
+    "selectedHotelId": "hotel-jtb-hampton",
+    "selectedRideProvider": "Uber",
+    "selectedRentalId": "rental-enterprise-standard"
+  },
+  "tracker": {
+    "sharedStages": [
+      {
+        "code": "request_received",
+        "label": "Request received",
+        "status": "complete",
+        "timestamp": "2026-06-29T14:01:00-04:00"
+      },
+      {
+        "code": "location_received",
+        "label": "Location received",
+        "status": "complete",
+        "timestamp": "2026-06-29T14:02:00-04:00"
+      },
+      {
+        "code": "dispatch_notified",
+        "label": "Andy's dispatch notified",
+        "status": "complete",
+        "timestamp": "2026-06-29T14:03:00-04:00"
+      }
+    ],
+    "branches": {
+      "truckRepair": [
+        {
+          "code": "incident_created",
+          "label": "Incident created",
+          "status": "complete",
+          "timestamp": "2026-06-29T14:03:00-04:00"
+        },
+        {
+          "code": "tech_assigned",
+          "label": "Tech assigned",
+          "status": "complete",
+          "timestamp": "2026-06-29T14:08:00-04:00"
+        },
+        {
+          "code": "eta_confirmed",
+          "label": "ETA confirmed: 90 minutes",
+          "status": "current",
+          "timestamp": "2026-06-29T14:09:00-04:00"
+        },
+        {
+          "code": "triage_started",
+          "label": "Truck triage started",
+          "status": "upcoming",
+          "timestamp": null
+        }
+      ],
+      "ride": [
+        {
+          "code": "provider_selected",
+          "label": "Uber selected",
+          "status": "complete",
+          "timestamp": "2026-06-29T14:05:00-04:00"
+        },
+        {
+          "code": "driver_match",
+          "label": "Driver match in progress",
+          "status": "complete",
+          "timestamp": "2026-06-29T14:06:00-04:00"
+        },
+        {
+          "code": "driver_assigned",
+          "label": "Driver assigned",
+          "status": "current",
+          "timestamp": "2026-06-29T14:07:00-04:00"
+        },
+        {
+          "code": "track_ride",
+          "label": "Track ride link ready",
+          "status": "complete",
+          "timestamp": "2026-06-29T14:07:00-04:00"
+        }
+      ],
+      "hotel": [
+        {
+          "code": "hotel_selected",
+          "label": "Hotel selected",
+          "status": "complete",
+          "timestamp": "2026-06-29T14:04:00-04:00"
+        },
+        {
+          "code": "room_reserved",
+          "label": "Room reserved",
+          "status": "complete",
+          "timestamp": "2026-06-29T14:05:00-04:00"
+        },
+        {
+          "code": "hotel_contact_ready",
+          "label": "Address and phone ready",
+          "status": "complete",
+          "timestamp": "2026-06-29T14:05:00-04:00"
+        },
+        {
+          "code": "checkin_ready",
+          "label": "Check-in instructions ready",
+          "status": "current",
+          "timestamp": "2026-06-29T14:06:00-04:00"
+        }
+      ],
+      "rental": [
+        {
+          "code": "rental_request_received",
+          "label": "Enterprise request received",
+          "status": "complete",
+          "timestamp": "2026-06-29T14:05:00-04:00"
+        },
+        {
+          "code": "delivery_location_confirmed",
+          "label": "Delivery location confirmed",
+          "status": "complete",
+          "timestamp": "2026-06-29T14:06:00-04:00"
+        },
+        {
+          "code": "vehicle_assignment_pending",
+          "label": "Vehicle assignment pending",
+          "status": "current",
+          "timestamp": "2026-06-29T14:10:00-04:00"
+        },
+        {
+          "code": "delivery_eta",
+          "label": "Delivery ETA shown",
+          "status": "upcoming",
+          "timestamp": null
+        }
+      ]
+    }
+  },
+  "demoScenario": {
+    "name": "Southside Rescue Demo",
+    "summary": "A Florida Wide Cold Chain Transfer driver breaks down near Southside/JTB in Jacksonville with an overheating Ford Transit Cargo 250.",
+    "happyPathSelections": {
+      "location": "seedCurrentLocation",
+      "safetyStatus": "I'm roadside / need help fast",
+      "vehicleId": "veh-transit-17",
+      "waitOption": "hotel",
+      "hotelId": "hotel-jtb-hampton",
+      "rideProvider": "Uber",
+      "rentalId": "rental-enterprise-standard"
+    }
+  }
+}
