@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #101312;
+  background: #f8faf7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.emergency-glow {
+  box-shadow: 0 0 0 4px rgba(226, 66, 36, 0.16), 0 16px 42px rgba(226, 66, 36, 0.38);
+}
+
+.map-grid {
+  background-image:
+    linear-gradient(rgba(35, 107, 142, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(35, 107, 142, 0.12) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.hero-placeholder {
+  background:
+    radial-gradient(circle at 70% 22%, rgba(185, 213, 64, 0.3), transparent 22%),
+    linear-gradient(135deg, #101312, #26342d 54%, #4d8b3a);
+}
+
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: #e7ebe4;
+}
+
+.skeleton::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
+  animation: shimmer 1.1s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
